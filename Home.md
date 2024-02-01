@@ -1,1 +1,3 @@
-Welcome to the HTGAA wiki!
+Welcome to the HTGAA labs
+[Labs and protocols](https://github.com/Suvin-Sundararajan/HTGAA/blob/main/labprotocols.html)
+
